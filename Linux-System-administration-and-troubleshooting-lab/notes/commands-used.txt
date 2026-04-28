@@ -1,0 +1,9 @@
+id ahmad
+getent group helpdesk
+ls -ld /srv/shared/*
+sudo cat /etc/sudoers.d/helpdesk
+sudo systemctl status ssh
+sudo systemctl status nginx
+ping -c 4 8.8.8.8
+ssh ahmad@localhost
+sudo journalctl -u ssh --no-pager | tail -n 10
